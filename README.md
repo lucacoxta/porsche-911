@@ -2,7 +2,7 @@
 
 Página sobre o **Porsche 911**, uma lenda da engenharia alemã: história desde 1964, design, motor traseiro e as versões Carrera, Targa, Turbo e GT3.
 
-**Acesse:** https://lucacoxta.github.io/porsche911/
+**Acesse:** https://lucacoxta.github.io/porsche-911/
 
 ![Página do Porsche 911](docs/preview.jpg)
 
@@ -21,7 +21,7 @@ Página sobre o **Porsche 911**, uma lenda da engenharia alemã: história desde
 ## Como rodar
 
 ```bash
-git clone https://github.com/lucacoxta/porsche911.git
+git clone https://github.com/lucacoxta/porsche-911.git
 ```
 
 Depois, abra o `index.html` no navegador.
