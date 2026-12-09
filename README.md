@@ -1,21 +1,24 @@
 # Porsche 911
 
-Página sobre o **Porsche 911**, uma lenda da engenharia alemã: história desde 1964, design, motor traseiro e as versões Carrera, Targa, Turbo e GT3.
+Página de fã sobre o **Porsche 911**, uma lenda da engenharia alemã: a história desde 1964, o design com motor traseiro, as oito gerações e as versões Carrera, Targa, Turbo e GT3.
 
-**Acesse:** https://lucacoxta.github.io/porsche-911/
+**[Visitar site ↗](https://lucacoxta.github.io/porsche-911/)**
 
 ![Página do Porsche 911](docs/preview.jpg)
 
 ## Destaques
 
-- Imagem de fundo em tela cheia com o carro
-- Conteúdo em blocos com efeito de transparência sobre a imagem
-- Tipografia com hierarquia clara: título, subtítulos e destaques
+- Abertura em tela cheia com a foto do 911 Carrera S
+- **Linha do tempo interativa** das gerações (de 1964 ao 992), com navegação por clique ou pelas setas do teclado
+- Cards das versões com animação ao passar o mouse
+- Animações de entrada ao rolar, com `IntersectionObserver`, e respeito ao modo de movimento reduzido
+- Imagem otimizada de 1,9 MB para 100 KB
 
 ## Tecnologias
 
 - HTML5
 - CSS3
+- JavaScript
 - GitHub Pages
 
 ## Como rodar
@@ -30,3 +33,5 @@ Depois, abra o `index.html` no navegador.
 
 **Lucas da Costa Ferreira**
 [Portfólio](https://lucacoxta.github.io) · [LinkedIn](https://www.linkedin.com/in/lucasdacostaferreira/)
+
+> Página de fã, sem ligação oficial com a Porsche.

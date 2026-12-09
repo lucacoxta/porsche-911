@@ -1,21 +1,87 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <title>Porsche 911</title>
-  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Porsche 911 | Uma lenda da engenharia alemã</title>
+  <meta name="description" content="A história do Porsche 911 desde 1964: design, motor traseiro, gerações e as versões Carrera, Targa, Turbo e GT3.">
+  <meta property="og:image" content="https://lucacoxta.github.io/porsche-911/docs/preview.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,300..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
-  <h1>Porsche 911</h1>
-  <h2>Uma Lenda da Engenharia Alemã</h2>
-  <h3>Design, Potência e Tradição</h3>
-  <h4>Conheça mais sobre esse clássico</h4>
+  <header class="top">
+    <a href="#inicio" class="top__logo">911</a>
+    <nav aria-label="Seções">
+      <a href="#historia">História</a>
+      <a href="#geracoes">Gerações</a>
+      <a href="#versoes">Versões</a>
+    </nav>
+  </header>
 
-  <p id="historia">O Porsche 911 foi lançado em 1964 e rapidamente se tornou um dos carros esportivos mais icônicos do mundo.</p>
-  <p id="design">Seu design distinto com motor traseiro e linhas curvas é reconhecido em qualquer lugar.</p>
-  <p id="performance">Equipado com motores potentes, o 911 entrega desempenho impressionante nas pistas e nas ruas.</p>
-  <p id="tecnologia">Ao longo dos anos, o modelo evoluiu com tecnologias de ponta, sem perder sua essência clássica.</p>
-  <p id="variantes">A linha 911 inclui versões como Carrera, Targa, Turbo e GT3, cada uma com seu estilo e proposta.</p>
-  <p id="legado">Com décadas de história, o Porsche 911 continua sendo um sonho para entusiastas de carros esportivos.</p>
+  <main>
+    <section class="hero" id="inicio">
+      <img src="img/911-carrera-s.jpg" alt="Traseira de um Porsche 911 Carrera S com a lanterna vermelha acesa, em um estúdio escuro" class="hero__img">
+      <div class="hero__shade"></div>
+      <div class="hero__text">
+        <p class="kicker">Desde 1964</p>
+        <h1><span>Porsche</span> 911</h1>
+        <p class="hero__sub">Uma lenda da engenharia alemã. Design, potência e tradição em um só carro.</p>
+      </div>
+      <a href="#historia" class="hero__down" aria-label="Rolar para a história">↓</a>
+    </section>
+
+    <section class="section" id="historia">
+      <div class="wrap">
+        <p class="kicker reveal">01 · História</p>
+        <h2 class="reveal">Conheça mais sobre esse clássico</h2>
+        <div class="facts">
+          <article class="fact reveal"><span>1964</span><h3>O começo</h3><p>O Porsche 911 foi lançado em 1964 e rapidamente se tornou um dos carros esportivos mais icônicos do mundo.</p></article>
+          <article class="fact reveal"><span>Design</span><h3>Reconhecível em qualquer lugar</h3><p>Seu design com motor traseiro e linhas curvas é reconhecido em qualquer lugar.</p></article>
+          <article class="fact reveal"><span>Performance</span><h3>Pista e rua</h3><p>Equipado com motores potentes, o 911 entrega desempenho impressionante nas pistas e nas ruas.</p></article>
+          <article class="fact reveal"><span>Tecnologia</span><h3>Evolução sem perder a essência</h3><p>Ao longo dos anos, o modelo evoluiu com tecnologias de ponta, sem perder sua essência clássica.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="geracoes">
+      <div class="wrap">
+        <p class="kicker reveal">02 · Gerações</p>
+        <h2 class="reveal">Seis décadas de 911</h2>
+        <p class="lead reveal">Passe pela linha do tempo para ver como o carro mudou. Clique em uma geração para saber mais.</p>
+        <div class="gens reveal" role="tablist" aria-label="Gerações do 911" id="gens"></div>
+        <div class="gen-info reveal" id="gen-info" role="tabpanel" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section" id="versoes">
+      <div class="wrap">
+        <p class="kicker reveal">03 · Versões</p>
+        <h2 class="reveal">Um 911 para cada estilo</h2>
+        <div class="versions">
+          <article class="version reveal"><h3>Carrera</h3><p>A versão de entrada e a mais clássica: o equilíbrio entre conforto para o dia a dia e esportividade.</p></article>
+          <article class="version reveal"><h3>Targa</h3><p>Reconhecida pela barra larga atrás dos bancos e pelo teto removível sobre os ocupantes.</p></article>
+          <article class="version reveal"><h3>Turbo</h3><p>Motor com turbocompressor e foco em desempenho, mantendo o conforto de um carro de estrada.</p></article>
+          <article class="version reveal"><h3>GT3</h3><p>A versão mais voltada às pistas, com aerodinâmica e acerto inspirados nas competições.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="legacy">
+      <div class="wrap reveal">
+        <p class="kicker">04 · Legado</p>
+        <blockquote>Com décadas de história, o Porsche 911 continua sendo um sonho para entusiastas de carros esportivos.</blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Página de fã feita por <a href="https://lucacoxta.github.io" target="_blank" rel="noopener">Lucas da Costa Ferreira</a>. Sem ligação oficial com a Porsche.</p>
+    <a href="#inicio">Voltar ao topo ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
